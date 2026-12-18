@@ -1,0 +1,532 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Code coverage report for InventoXtar-Official-Website/src/App.jsx</title>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="../../prettify.css" />
+    <link rel="stylesheet" href="../../base.css" />
+    <link rel="shortcut icon" type="image/x-icon" href="../../favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style type='text/css'>
+        .coverage-summary .sorter {
+            background-image: url(../../sort-arrow-sprite.png);
+        }
+    </style>
+</head>
+    
+<body>
+<div class='wrapper'>
+    <div class='pad1'>
+        <h1><a href="../../index.html">All files</a> / <a href="index.html">InventoXtar-Official-Website/src</a> App.jsx</h1>
+        <div class='clearfix'>
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">96.18% </span>
+                <span class="quiet">Statements</span>
+                <span class='fraction'>126/131</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">90.14% </span>
+                <span class="quiet">Branches</span>
+                <span class='fraction'>64/71</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">86.2% </span>
+                <span class="quiet">Functions</span>
+                <span class='fraction'>25/29</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">96.18% </span>
+                <span class="quiet">Lines</span>
+                <span class='fraction'>126/131</span>
+            </div>
+        
+            
+        </div>
+        <p class="quiet">
+            Press <em>n</em> or <em>j</em> to go to the next uncovered block, <em>b</em>, <em>p</em> or <em>k</em> for the previous block.
+        </p>
+        <template id="filterTemplate">
+            <div class="quiet">
+                Filter:
+                <input type="search" id="fileSearch">
+            </div>
+        </template>
+    </div>
+    <div class='status-line high'></div>
+    <pre><table class="coverage">
+<tr><td class="line-count quiet"><a name='L1'></a><a href='#L1'>1</a>
+<a name='L2'></a><a href='#L2'>2</a>
+<a name='L3'></a><a href='#L3'>3</a>
+<a name='L4'></a><a href='#L4'>4</a>
+<a name='L5'></a><a href='#L5'>5</a>
+<a name='L6'></a><a href='#L6'>6</a>
+<a name='L7'></a><a href='#L7'>7</a>
+<a name='L8'></a><a href='#L8'>8</a>
+<a name='L9'></a><a href='#L9'>9</a>
+<a name='L10'></a><a href='#L10'>10</a>
+<a name='L11'></a><a href='#L11'>11</a>
+<a name='L12'></a><a href='#L12'>12</a>
+<a name='L13'></a><a href='#L13'>13</a>
+<a name='L14'></a><a href='#L14'>14</a>
+<a name='L15'></a><a href='#L15'>15</a>
+<a name='L16'></a><a href='#L16'>16</a>
+<a name='L17'></a><a href='#L17'>17</a>
+<a name='L18'></a><a href='#L18'>18</a>
+<a name='L19'></a><a href='#L19'>19</a>
+<a name='L20'></a><a href='#L20'>20</a>
+<a name='L21'></a><a href='#L21'>21</a>
+<a name='L22'></a><a href='#L22'>22</a>
+<a name='L23'></a><a href='#L23'>23</a>
+<a name='L24'></a><a href='#L24'>24</a>
+<a name='L25'></a><a href='#L25'>25</a>
+<a name='L26'></a><a href='#L26'>26</a>
+<a name='L27'></a><a href='#L27'>27</a>
+<a name='L28'></a><a href='#L28'>28</a>
+<a name='L29'></a><a href='#L29'>29</a>
+<a name='L30'></a><a href='#L30'>30</a>
+<a name='L31'></a><a href='#L31'>31</a>
+<a name='L32'></a><a href='#L32'>32</a>
+<a name='L33'></a><a href='#L33'>33</a>
+<a name='L34'></a><a href='#L34'>34</a>
+<a name='L35'></a><a href='#L35'>35</a>
+<a name='L36'></a><a href='#L36'>36</a>
+<a name='L37'></a><a href='#L37'>37</a>
+<a name='L38'></a><a href='#L38'>38</a>
+<a name='L39'></a><a href='#L39'>39</a>
+<a name='L40'></a><a href='#L40'>40</a>
+<a name='L41'></a><a href='#L41'>41</a>
+<a name='L42'></a><a href='#L42'>42</a>
+<a name='L43'></a><a href='#L43'>43</a>
+<a name='L44'></a><a href='#L44'>44</a>
+<a name='L45'></a><a href='#L45'>45</a>
+<a name='L46'></a><a href='#L46'>46</a>
+<a name='L47'></a><a href='#L47'>47</a>
+<a name='L48'></a><a href='#L48'>48</a>
+<a name='L49'></a><a href='#L49'>49</a>
+<a name='L50'></a><a href='#L50'>50</a>
+<a name='L51'></a><a href='#L51'>51</a>
+<a name='L52'></a><a href='#L52'>52</a>
+<a name='L53'></a><a href='#L53'>53</a>
+<a name='L54'></a><a href='#L54'>54</a>
+<a name='L55'></a><a href='#L55'>55</a>
+<a name='L56'></a><a href='#L56'>56</a>
+<a name='L57'></a><a href='#L57'>57</a>
+<a name='L58'></a><a href='#L58'>58</a>
+<a name='L59'></a><a href='#L59'>59</a>
+<a name='L60'></a><a href='#L60'>60</a>
+<a name='L61'></a><a href='#L61'>61</a>
+<a name='L62'></a><a href='#L62'>62</a>
+<a name='L63'></a><a href='#L63'>63</a>
+<a name='L64'></a><a href='#L64'>64</a>
+<a name='L65'></a><a href='#L65'>65</a>
+<a name='L66'></a><a href='#L66'>66</a>
+<a name='L67'></a><a href='#L67'>67</a>
+<a name='L68'></a><a href='#L68'>68</a>
+<a name='L69'></a><a href='#L69'>69</a>
+<a name='L70'></a><a href='#L70'>70</a>
+<a name='L71'></a><a href='#L71'>71</a>
+<a name='L72'></a><a href='#L72'>72</a>
+<a name='L73'></a><a href='#L73'>73</a>
+<a name='L74'></a><a href='#L74'>74</a>
+<a name='L75'></a><a href='#L75'>75</a>
+<a name='L76'></a><a href='#L76'>76</a>
+<a name='L77'></a><a href='#L77'>77</a>
+<a name='L78'></a><a href='#L78'>78</a>
+<a name='L79'></a><a href='#L79'>79</a>
+<a name='L80'></a><a href='#L80'>80</a>
+<a name='L81'></a><a href='#L81'>81</a>
+<a name='L82'></a><a href='#L82'>82</a>
+<a name='L83'></a><a href='#L83'>83</a>
+<a name='L84'></a><a href='#L84'>84</a>
+<a name='L85'></a><a href='#L85'>85</a>
+<a name='L86'></a><a href='#L86'>86</a>
+<a name='L87'></a><a href='#L87'>87</a>
+<a name='L88'></a><a href='#L88'>88</a>
+<a name='L89'></a><a href='#L89'>89</a>
+<a name='L90'></a><a href='#L90'>90</a>
+<a name='L91'></a><a href='#L91'>91</a>
+<a name='L92'></a><a href='#L92'>92</a>
+<a name='L93'></a><a href='#L93'>93</a>
+<a name='L94'></a><a href='#L94'>94</a>
+<a name='L95'></a><a href='#L95'>95</a>
+<a name='L96'></a><a href='#L96'>96</a>
+<a name='L97'></a><a href='#L97'>97</a>
+<a name='L98'></a><a href='#L98'>98</a>
+<a name='L99'></a><a href='#L99'>99</a>
+<a name='L100'></a><a href='#L100'>100</a>
+<a name='L101'></a><a href='#L101'>101</a>
+<a name='L102'></a><a href='#L102'>102</a>
+<a name='L103'></a><a href='#L103'>103</a>
+<a name='L104'></a><a href='#L104'>104</a>
+<a name='L105'></a><a href='#L105'>105</a>
+<a name='L106'></a><a href='#L106'>106</a>
+<a name='L107'></a><a href='#L107'>107</a>
+<a name='L108'></a><a href='#L108'>108</a>
+<a name='L109'></a><a href='#L109'>109</a>
+<a name='L110'></a><a href='#L110'>110</a>
+<a name='L111'></a><a href='#L111'>111</a>
+<a name='L112'></a><a href='#L112'>112</a>
+<a name='L113'></a><a href='#L113'>113</a>
+<a name='L114'></a><a href='#L114'>114</a>
+<a name='L115'></a><a href='#L115'>115</a>
+<a name='L116'></a><a href='#L116'>116</a>
+<a name='L117'></a><a href='#L117'>117</a>
+<a name='L118'></a><a href='#L118'>118</a>
+<a name='L119'></a><a href='#L119'>119</a>
+<a name='L120'></a><a href='#L120'>120</a>
+<a name='L121'></a><a href='#L121'>121</a>
+<a name='L122'></a><a href='#L122'>122</a>
+<a name='L123'></a><a href='#L123'>123</a>
+<a name='L124'></a><a href='#L124'>124</a>
+<a name='L125'></a><a href='#L125'>125</a>
+<a name='L126'></a><a href='#L126'>126</a>
+<a name='L127'></a><a href='#L127'>127</a>
+<a name='L128'></a><a href='#L128'>128</a>
+<a name='L129'></a><a href='#L129'>129</a>
+<a name='L130'></a><a href='#L130'>130</a>
+<a name='L131'></a><a href='#L131'>131</a>
+<a name='L132'></a><a href='#L132'>132</a>
+<a name='L133'></a><a href='#L133'>133</a>
+<a name='L134'></a><a href='#L134'>134</a>
+<a name='L135'></a><a href='#L135'>135</a>
+<a name='L136'></a><a href='#L136'>136</a>
+<a name='L137'></a><a href='#L137'>137</a>
+<a name='L138'></a><a href='#L138'>138</a>
+<a name='L139'></a><a href='#L139'>139</a>
+<a name='L140'></a><a href='#L140'>140</a>
+<a name='L141'></a><a href='#L141'>141</a>
+<a name='L142'></a><a href='#L142'>142</a>
+<a name='L143'></a><a href='#L143'>143</a>
+<a name='L144'></a><a href='#L144'>144</a>
+<a name='L145'></a><a href='#L145'>145</a>
+<a name='L146'></a><a href='#L146'>146</a>
+<a name='L147'></a><a href='#L147'>147</a>
+<a name='L148'></a><a href='#L148'>148</a>
+<a name='L149'></a><a href='#L149'>149</a>
+<a name='L150'></a><a href='#L150'>150</a></td><td class="line-coverage quiet"><span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">19x</span>
+<span class="cline-any cline-yes">19x</span>
+<span class="cline-any cline-yes">19x</span>
+<span class="cline-any cline-yes">13x</span>
+<span class="cline-any cline-yes">13x</span>
+<span class="cline-any cline-yes">13x</span>
+<span class="cline-any cline-yes">19x</span>
+<span class="cline-any cline-yes">19x</span>
+<span class="cline-any cline-yes">19x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">157x</span>
+<span class="cline-any cline-yes">157x</span>
+<span class="cline-any cline-yes">157x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">12x</span>
+<span class="cline-any cline-yes">12x</span>
+<span class="cline-any cline-yes">12x</span>
+<span class="cline-any cline-yes">12x</span>
+<span class="cline-any cline-yes">12x</span>
+<span class="cline-any cline-yes">7x</span>
+<span class="cline-any cline-yes">7x</span>
+<span class="cline-any cline-yes">7x</span>
+<span class="cline-any cline-yes">12x</span>
+<span class="cline-any cline-yes">12x</span>
+<span class="cline-any cline-yes">12x</span>
+<span class="cline-any cline-yes">12x</span>
+<span class="cline-any cline-yes">12x</span>
+<span class="cline-any cline-yes">12x</span>
+<span class="cline-any cline-yes">12x</span>
+<span class="cline-any cline-yes">12x</span>
+<span class="cline-any cline-yes">12x</span>
+<span class="cline-any cline-yes">12x</span>
+<span class="cline-any cline-yes">12x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">16x</span>
+<span class="cline-any cline-yes">16x</span>
+<span class="cline-any cline-yes">15x</span>
+<span class="cline-any cline-yes">15x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-yes">15x</span>
+<span class="cline-any cline-yes">15x</span>
+<span class="cline-any cline-yes">106x</span>
+<span class="cline-any cline-yes">106x</span>
+<span class="cline-any cline-yes">15x</span>
+<span class="cline-any cline-yes">15x</span>
+<span class="cline-any cline-yes">16x</span>
+<span class="cline-any cline-yes">16x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">7x</span>
+<span class="cline-any cline-yes">7x</span>
+<span class="cline-any cline-yes">7x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-yes">33x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">7x</span>
+<span class="cline-any cline-yes">7x</span>
+<span class="cline-any cline-yes">7x</span>
+<span class="cline-any cline-yes">7x</span>
+<span class="cline-any cline-yes">7x</span>
+<span class="cline-any cline-yes">7x</span>
+<span class="cline-any cline-yes">7x</span>
+<span class="cline-any cline-neutral">&nbsp;</span></td><td class="text"><pre class="prettyprint lang-js">import { useEffect, useMemo, useState } from "react";
+&nbsp;
+const avatar = "https://avatars.githubusercontent.com/u/152204613?v=4";
+&nbsp;
+const projects = [
+  { title: "Flowstate", category: "software", label: "Software", code: "TOOLKIT", status: "2025", visual: "orbit", description: "A focused workspace for turning scattered thoughts into momentum." },
+  { title: "Copper &amp; Co.", category: "minecraft", label: "Minecraft mod", code: "MOD", status: "1.21+", visual: "copper", description: "More ways to build, tinker, and make your world yours." },
+  { title: "Afterglow", category: "minecraft", label: "Datapack", code: "DATAPACK", status: "1.20+", visual: "night", description: "A little more magic for the hours after the sun goes down." },
+  { title: "Moment Zero", category: "games", label: "Game prototype", code: "GAME", status: "In progress", visual: "arcade", description: "A tiny arcade game about timing, risk, and one more run." },
+  { title: "Signal / Local", category: "software", label: "Utility", code: "UTILITY", status: "Open source", visual: "signal", description: "Small, dependable tools for a calmer digital life." },
+  { title: "Field Notes", category: "minecraft", label: "Server plugin", code: "PLUGIN", status: "Coming soon", visual: "meadow", description: "Gentle systems that make multiplayer worlds feel alive." },
+];
+&nbsp;
+const games = [
+  { name: "Forza Horizon 5", type: "Open road", image: "https://cdn.mos.cms.futurecdn.net/hPEGE7FBkGkRm86CKBFEcU-1920-80.jpg", color: "#e5aa5e", glow: "#a96a37", wide: true },
+  { name: "Minecraft", type: "Build &amp; explore", image: "https://gamerjournalist.com/wp-content/uploads/2022/06/minecraft-banner-ideas-featured.jpg?w=1200", color: "#99b878", glow: "#4b704e", wide: true },
+  { name: "Genshin Impact", type: "Teyvat", image: "https://assetsio.gnwcdn.com/Genshin-Impact-Version-7-2-Livestream-Header.jpg?width=690&amp;quality=85&amp;format=jpg&amp;dpr=3&amp;auto=webp", color: "#d9b4e9", glow: "#745c9b" },
+  { name: "Wuthering Waves", type: "Resonance", image: "https://hw-media-cdn-mingchao.kurogame.com/object/1790611200000/dngsdsx5ljkeowz86m-1790680670533.jpg", color: "#8bbbc7", glow: "#3d6c78" },
+  { name: "Among Us", type: "Impostor", image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxPzI0q3aKmTH33vLWuGCQur0MiVNzTC73K9ku8wqMuA&amp;s=10", color: "#e58278", glow: "#894843" },
+];
+&nbsp;
+const visualMarkup = {
+  orbit: &lt;&gt;&lt;div className="app-window"&gt;&lt;div className="window-bar"&gt;&lt;i /&gt;&lt;i /&gt;&lt;i /&gt;&lt;/div&gt;&lt;div className="app-sidebar" /&gt;&lt;div className="app-lines"&gt;&lt;b /&gt;&lt;b /&gt;&lt;b /&gt;&lt;b /&gt;&lt;/div&gt;&lt;/div&gt;&lt;strong&gt;flow&lt;span&gt;state&lt;/span&gt;&lt;/strong&gt;&lt;/&gt;,
+  copper: &lt;&gt;&lt;div className="block-scene"&gt;&lt;div className="block-grass" /&gt;&lt;div className="block-dirt" /&gt;&lt;div className="block-stone" /&gt;&lt;/div&gt;&lt;small&gt;BUILD&lt;br /&gt;BEYOND&lt;/small&gt;&lt;/&gt;,
+  night: &lt;&gt;&lt;div className="datapack-book"&gt;&lt;span&gt;✦&lt;/span&gt;&lt;/div&gt;&lt;div className="moon"&gt;☾&lt;/div&gt;&lt;div className="stars"&gt;·  ·  *&lt;br /&gt;  · *  ·&lt;/div&gt;&lt;/&gt;,
+  arcade: &lt;&gt;&lt;div className="controller"&gt;&lt;span /&gt;&lt;i /&gt;&lt;b /&gt;&lt;/div&gt;&lt;div className="arcade-grid" /&gt;&lt;/&gt;,
+  signal: &lt;&gt;&lt;div className="terminal-window"&gt;&lt;div&gt;&amp;gt; sync --local&lt;/div&gt;&lt;div&gt;&amp;gt; status: ready&lt;/div&gt;&lt;div&gt;&amp;gt; _&lt;/div&gt;&lt;/div&gt;&lt;div className="signal-line" /&gt;&lt;/&gt;,
+  meadow: &lt;&gt;&lt;div className="plugin-landscape"&gt;&lt;i /&gt;&lt;b /&gt;&lt;span /&gt;&lt;/div&gt;&lt;div className="meadow-word"&gt;FIELD&lt;br /&gt;NOTES&lt;/div&gt;&lt;span className="meadow-sun"&gt;✹&lt;/span&gt;&lt;/&gt;,
+};
+&nbsp;
+function usePath() {
+  const [path, setPath] = useState(window.location.pathname);
+  useEffect(() =&gt; {
+    const handlePopState = () =&gt; setPath(window.location.pathname);
+    window.addEventListener("popstate", handlePopState);
+    return () =&gt; window.removeEventListener("popstate", handlePopState);
+  }, []);
+  return path.replace(/\/+$/, "") || "/";
+}
+&nbsp;
+function navigate(event, href) {
+  if (href.startsWith("http") || href.startsWith("mailto:")) <span class="branch-0 cbranch-no" title="branch not covered" >return;</span>
+  event.preventDefault();
+  window.history.pushState({}, "", href);
+  window.dispatchEvent(new PopStateEvent("popstate"));
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+&nbsp;
+function Link({ href, children, className = "", onClick, ...props }) {
+  return &lt;a className={className} href={href} onClick={(event) =&gt; { onClick?.(event); navigate(event, href); }} {...props}&gt;{children}&lt;/a&gt;;
+}
+&nbsp;
+function Header() {
+  const [open, setOpen] = useState(false);
+  const currentPath = usePath();
+  const links = [["/work/", "Work"], ["/about/", "About"], ["/process/", "Process"], ["/play/", "Play"]];
+  useEffect(() =&gt; {
+    const closeMenu = () =&gt; setOpen(false);
+    window.addEventListener("popstate", closeMenu);
+    return () =&gt; window.removeEventListener("popstate", closeMenu);
+  }, []);
+  useEffect(() =&gt; setOpen(false), [currentPath]);
+  return &lt;header className="site-header"&gt;
+    &lt;Link className="brand" href="/"&gt;&lt;img className="brand-avatar" src={avatar} alt="" /&gt;&lt;span&gt;Invento&lt;span className="brand-accent"&gt;Xtar&lt;/span&gt;&lt;/span&gt;&lt;/Link&gt;
+    &lt;button className="menu-toggle" aria-expanded={open} aria-controls="site-nav" onClick={() =&gt; setOpen(!open)}&gt;Menu &lt;span className="menu-icon" aria-hidden="true"&gt;&lt;i /&gt;&lt;i /&gt;&lt;/span&gt;&lt;/button&gt;
+    &lt;nav id="site-nav" className={`site-nav${open ? " is-open" : ""}`} onClick={() =&gt; setOpen(false)}&gt;
+      {links.map(([href, label]) =&gt; &lt;Link key={href} href={href} onClick={() =&gt; setOpen(false)}&gt;{label}&lt;/Link&gt;)}
+      &lt;Link className="nav-cta" href="/contact/"&gt;Let's talk &lt;span&gt;↗&lt;/span&gt;&lt;/Link&gt;
+    &lt;/nav&gt;
+  &lt;/header&gt;;
+}
+&nbsp;
+function Footer() {
+  return &lt;footer className="site-footer section-shell"&gt;&lt;Link className="brand" href="/"&gt;&lt;img className="brand-avatar" src={avatar} alt="" /&gt;&lt;span&gt;Invento&lt;span className="brand-accent"&gt;Xtar&lt;/span&gt;&lt;/span&gt;&lt;/Link&gt;&lt;p&gt;© 2025 InventoXtar. Made from a curious corner of the internet.&lt;/p&gt;&lt;div className="footer-links"&gt;&lt;Link href="/work/"&gt;Work&lt;/Link&gt;&lt;Link href="/about/"&gt;About&lt;/Link&gt;&lt;Link href="/play/"&gt;Play&lt;/Link&gt;&lt;a href="https://github.com/" target="_blank" rel="noreferrer"&gt;GitHub ↗&lt;/a&gt;&lt;/div&gt;&lt;/footer&gt;;
+}
+&nbsp;
+function useReveals(dependencies = []) {
+  useEffect(() =&gt; {
+    const items = document.querySelectorAll(".reveal:not(.is-visible)");
+    const observer = new IntersectionObserver(<span class="fstat-no" title="function not covered" >(entries) =&gt; entries.forEach((entry) =&gt; {</span>
+<span class="cstat-no" title="statement not covered" >      if (entry.isIntersecting) {</span>
+<span class="cstat-no" title="statement not covered" >        entry.target.classList.add("is-visible");</span>
+<span class="cstat-no" title="statement not covered" >        observer.unobserve(entry.target);</span>
+<span class="cstat-no" title="statement not covered" >      }</span>
+    }), { threshold: 0.12, rootMargin: "0px 0px -35px" });
+    items.forEach((item, index) =&gt; {
+      item.style.setProperty("--reveal-delay", `${Math.min(index, 5) * 70}ms`);
+      observer.observe(item);
+    });
+    return () =&gt; observer.disconnect();
+  }, dependencies);
+}
+&nbsp;
+function BackToTop() {
+  const [visible, setVisible] = useState(false);
+  useEffect(() =&gt; {
+    const update = <span class="fstat-no" title="function not covered" >() =&gt; setVisible(window.scrollY &gt; window.innerHeight * 0.8);</span>
+    window.addEventListener("scroll", update, { passive: true });
+    return () =&gt; window.removeEventListener("scroll", update);
+  }, []);
+  return &lt;button className={`back-to-top${<span class="branch-0 cbranch-no" title="branch not covered" >visible ? " is-visible" : "</span>"}`} type="button" aria-label="Go to top" onClick={<span class="fstat-no" title="function not covered" >() =&gt; window.scrollTo({ top: 0, behavior: "smooth" })}&gt;↑</span> &lt;span&gt;Top&lt;/span&gt;&lt;/button&gt;;
+}
+&nbsp;
+function Shell({ children, pageClass = "" }) {
+  useReveals([pageClass]);
+  return &lt;&gt;&lt;div className="page-glow page-glow--one" /&gt;&lt;div className="page-glow page-glow--two" /&gt;&lt;Header /&gt;{children}&lt;Footer /&gt;&lt;BackToTop /&gt;&lt;/&gt;;
+}
+&nbsp;
+function Home() {
+  const [filter, setFilter] = useState("all");
+  const filtered = useMemo(() =&gt; projects.filter((project) =&gt; filter === "all" || project.category === filter), [filter]);
+  useReveals([filter]);
+  return &lt;Shell&gt;&lt;main id="top"&gt;
+    &lt;section className="hero section-shell"&gt;&lt;div className="hero-copy"&gt;&lt;p className="eyebrow"&gt;&lt;span className="status-dot" /&gt; Independent creator · Online&lt;/p&gt;&lt;h1&gt;Small team.&lt;br /&gt;&lt;em&gt;Big worlds.&lt;/em&gt;&lt;/h1&gt;&lt;p className="hero-intro"&gt;InventoXtar is a one-person creative lab making useful software, playful games, and unforgettable experiences for curious people.&lt;/p&gt;&lt;div className="hero-actions"&gt;&lt;Link className="button button--primary" href="/work/"&gt;Explore the work &lt;span&gt;↗&lt;/span&gt;&lt;/Link&gt;&lt;Link className="text-link" href="/about/"&gt;What is InventoXtar? &lt;span&gt;↗&lt;/span&gt;&lt;/Link&gt;&lt;/div&gt;&lt;/div&gt;&lt;div className="hero-art" aria-label="InventoXtar idea engine emblem"&gt;&lt;div className="maker-grid" /&gt;&lt;div className="idea-engine"&gt;&lt;div className="engine-halo" /&gt;&lt;div className="engine-core"&gt;&lt;span&gt;IX&lt;/span&gt;&lt;i /&gt;&lt;/div&gt;&lt;div className="engine-path engine-path--one"&gt;&lt;b&gt;&amp;lt;/&amp;gt;&lt;/b&gt;&lt;/div&gt;&lt;div className="engine-path engine-path--two"&gt;&lt;b&gt;✦&lt;/b&gt;&lt;/div&gt;&lt;div className="engine-path engine-path--three"&gt;&lt;b&gt;◈&lt;/b&gt;&lt;/div&gt;&lt;div className="engine-node engine-node--one" /&gt;&lt;div className="engine-node engine-node--two" /&gt;&lt;div className="engine-node engine-node--three" /&gt;&lt;/div&gt;&lt;div className="art-label art-label--top"&gt;IDEAS&lt;br /&gt;&lt;b&gt;IN MOTION&lt;/b&gt;&lt;/div&gt;&lt;div className="art-label art-label--bottom"&gt;INVENTOXTAR &lt;span&gt;✳&lt;/span&gt; SOLO DEV&lt;/div&gt;&lt;/div&gt;&lt;/section&gt;
+    &lt;div className="ticker" aria-label="What InventoXtar makes"&gt;&lt;div className="ticker-track"&gt;{["SOFTWARE", "MINECRAFT MODS", "GAMES", "DATAPACKS", "GOOD IDEAS", "SOFTWARE", "MINECRAFT MODS", "GAMES", "DATAPACKS", "GOOD IDEAS"].map((item, index) =&gt; &lt;span key={`${item}-${index}`}&gt;{index % 2 ? item : &lt;&gt;{item}&lt;/&gt;} {index &lt; 9 &amp;&amp; &lt;i&gt;✦&lt;/i&gt;}&lt;/span&gt;)}&lt;/div&gt;&lt;/div&gt;
+    &lt;section className="section-shell work-section"&gt;&lt;SectionHeading eyebrow="01 / Selected work" title={&lt;&gt;Things I’ve&lt;br /&gt;&lt;em&gt;made.&lt;/em&gt;&lt;/&gt;} note="A growing collection of tools, worlds, and experiments. Built with care, released with curiosity." /&gt;&lt;div className="filter-row" role="group" aria-label="Filter projects"&gt;{["all", "software", "minecraft", "games"].map((item) =&gt; &lt;button key={item} className={`filter-button${filter === item ? " is-active" : ""}`} onClick={() =&gt; setFilter(item)}&gt;{item[0].toUpperCase() + item.slice(1)} &lt;span&gt;{String(item === "all" ? projects.length : projects.filter((project) =&gt; project.category === item).length).padStart(2, "0")}&lt;/span&gt;&lt;/button&gt;)}&lt;/div&gt;&lt;div className="project-grid"&gt;{filtered.map((project, index) =&gt; &lt;ProjectCard key={project.title} project={project} index={index} /&gt;)}&lt;/div&gt;&lt;/section&gt;
+    &lt;AboutSection /&gt;&lt;ProcessSection /&gt;&lt;PlayTeaser /&gt;&lt;ContactTeaser /&gt;
+  &lt;/main&gt;&lt;/Shell&gt;;
+}
+&nbsp;
+function SectionHeading({ eyebrow, title, note }) { return &lt;div className="section-heading reveal"&gt;&lt;div&gt;&lt;p className="eyebrow"&gt;{eyebrow}&lt;/p&gt;&lt;h2&gt;{title}&lt;/h2&gt;&lt;/div&gt;&lt;p className="section-note"&gt;{note}&lt;/p&gt;&lt;/div&gt;; }
+function ProjectCard({ project, index }) { return &lt;article className={`project-card reveal${index % 4 === 0 ? " project-card--wide" : ""}`} data-category={project.category}&gt;&lt;div className={`project-visual visual--${project.visual}`}&gt;&lt;span className="visual-code"&gt;{String(projects.indexOf(project) + 1).padStart(2, "0")} / {project.code}&lt;/span&gt;{visualMarkup[project.visual]}&lt;/div&gt;&lt;div className="project-meta"&gt;&lt;span&gt;{project.label}&lt;/span&gt;&lt;span&gt;{project.status}&lt;/span&gt;&lt;/div&gt;&lt;h3&gt;{project.title}&lt;/h3&gt;&lt;p&gt;{project.description}&lt;/p&gt;&lt;Link href="/work/" className="card-link"&gt;View project ↗&lt;/Link&gt;&lt;/article&gt;; }
+function AboutSection() { return &lt;section className="about-section section-shell"&gt;&lt;div className="about-stamp reveal"&gt;✦&lt;br /&gt;&lt;small&gt;MADE&lt;br /&gt;WITH&lt;br /&gt;INTENT&lt;/small&gt;&lt;/div&gt;&lt;div className="about-copy reveal"&gt;&lt;p className="eyebrow"&gt;02 / The person behind it&lt;/p&gt;&lt;h2&gt;Making room&lt;br /&gt;for &lt;em&gt;wonder.&lt;/em&gt;&lt;/h2&gt;&lt;/div&gt;&lt;div className="about-text reveal"&gt;&lt;p&gt;Hi, I’m the solo developer behind InventoXtar. I like taking a weird idea, giving it a sturdy foundation, and seeing where it goes.&lt;/p&gt;&lt;p&gt;From a quality-of-life tool to a whole new game mechanic, every project starts with the same question: &lt;strong&gt;could this make someone’s day a little better?&lt;/strong&gt;&lt;/p&gt;&lt;Link className="text-link" href="/about/"&gt;Say hello &lt;span&gt;↗&lt;/span&gt;&lt;/Link&gt;&lt;/div&gt;&lt;/section&gt;; }
+function ProcessSection() { return &lt;section className="process-section section-shell"&gt;&lt;SectionHeading eyebrow="03 / How it comes together" title={&lt;&gt;Curiosity&lt;br /&gt;&lt;em&gt;→ craft.&lt;/em&gt;&lt;/&gt;} note="No bloated process. Just good questions, thoughtful iterations, and a stubborn eye for the details." /&gt;&lt;div className="process-grid"&gt;{[["01", "Explore", "Start with the spark. Find the interesting problem hiding underneath the obvious one."], ["02", "Make", "Turn the rough idea into something real, testable, and surprisingly fun to use."], ["03", "Refine", "Polish the edges, sweat the small stuff, and make sure it feels as good as it works."]].map(([number, title, text]) =&gt; &lt;div className="process-step reveal" key={number}&gt;&lt;span&gt;{number}&lt;/span&gt;&lt;div&gt;&lt;h3&gt;{title}&lt;/h3&gt;&lt;p&gt;{text}&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;)}&lt;/div&gt;&lt;/section&gt;; }
+function PlayTeaser() { return &lt;section className="play-section section-shell"&gt;&lt;SectionHeading eyebrow="04 / When I’m not building" title={&lt;&gt;Player&lt;br /&gt;&lt;em&gt;one.&lt;/em&gt;&lt;/&gt;} note="Games are part of the inspiration too — worlds to explore, systems to study, and plenty of one more run." /&gt;&lt;div className="game-shelf"&gt;{games.map((game, index) =&gt; &lt;article className={`game-card reveal${game.wide ? " game-card--wide" : ""}`} style={{ "--game-color": game.color, "--game-glow": game.glow, "--game-image": `url('${game.image}')` }} key={game.name}&gt;&lt;div className="game-card__banner"&gt;&lt;span className="game-card__banner-kicker"&gt;GAME UNIVERSE&lt;/span&gt;&lt;span className="game-card__banner-title"&gt;{game.name}&lt;/span&gt;&lt;/div&gt;&lt;span className="game-card__number"&gt;{String(index + 1).padStart(2, "0")} / PLAY&lt;/span&gt;&lt;h3 className="game-card__name"&gt;{game.name}&lt;/h3&gt;&lt;span className="game-card__type"&gt;{game.type}&lt;/span&gt;&lt;/article&gt;)}&lt;/div&gt;&lt;Link className="text-link" href="/play/"&gt;See the full player shelf &lt;span&gt;↗&lt;/span&gt;&lt;/Link&gt;&lt;/section&gt;; }
+function ContactTeaser() { return &lt;section className="contact-section section-shell"&gt;&lt;div className="contact-star"&gt;✳&lt;/div&gt;&lt;p className="eyebrow"&gt;05 / Your turn&lt;/p&gt;&lt;h2&gt;Ideas into&lt;br /&gt;&lt;em&gt;reality.&lt;/em&gt;&lt;/h2&gt;&lt;p&gt;Have an idea? I can’t promise every experiment will work perfectly, but I’ll give it a thoughtful try and keep learning until it gets closer.&lt;/p&gt;&lt;Link className="button button--light" href="/contact/"&gt;Share an idea &lt;span&gt;↗&lt;/span&gt;&lt;/Link&gt;&lt;/section&gt;; }
+&nbsp;
+const pageContent = {
+  "/work": { className: "work-page", eyebrow: "01 / Selected work", title: &lt;&gt;Built with&lt;br /&gt;&lt;em&gt;curiosity.&lt;/em&gt;&lt;/&gt;, lede: "A temporary home for software, Minecraft mods, plugins, datapacks, and game experiments. New work will land here as it becomes ready to share." },
+  "/about": { className: "about-page", eyebrow: "02 / The person behind it", title: &lt;&gt;One developer.&lt;br /&gt;&lt;em&gt;Many directions.&lt;/em&gt;&lt;/&gt;, lede: "InventoXtar is my independent corner of the internet — a place for software, games, Minecraft projects, and experiments that are worth making." },
+  "/process": { className: "process-page", eyebrow: "03 / How it comes together", title: &lt;&gt;From spark&lt;br /&gt;&lt;em&gt;to something real.&lt;/em&gt;&lt;/&gt;, lede: "No bloated process. Just good questions, thoughtful iterations, and a stubborn eye for the details." },
+  "/contact": { className: "contact-page", eyebrow: "05 / Your turn", title: &lt;&gt;Ideas into&lt;br /&gt;&lt;em&gt;reality.&lt;/em&gt;&lt;/&gt;, lede: "Have an idea? I can’t promise every experiment will work perfectly, but I’ll give it a thoughtful try and keep learning until it gets closer." },
+};
+&nbsp;
+function Subpage({ page }) {
+  useReveals([page.className]);
+  return &lt;Shell&gt;&lt;main className={`subpage-main section-shell ${page.className}`}&gt;&lt;p className="eyebrow"&gt;{page.eyebrow}&lt;/p&gt;&lt;h1&gt;{page.title}&lt;/h1&gt;&lt;p className="subpage-lede"&gt;{page.lede}&lt;/p&gt;{page.className === <span class="branch-0 cbranch-no" title="branch not covered" >"work-page" &amp;&amp; &lt;&gt;&lt;div className="work-status"&gt;&lt;span&gt;&lt;b&gt;06&lt;/b&gt; directions&lt;/span&gt;&lt;span&gt;&lt;b&gt;01&lt;/b&gt; independent creator&lt;/span&gt;&lt;span&gt;&lt;b&gt;∞&lt;/b&gt; experiments ahead&lt;/span&gt;&lt;/div&gt;&lt;div className="subpage-grid work-grid"&gt;&lt;InfoCard label="SOFTWARE / 02" title="Tools with a point of view." text="Useful, focused software for turning scattered thoughts into momentum. Designed around clarity, not feature overload." href="/contact/" link="Discuss a tool" /&gt;&lt;InfoCard label="MINECRAFT / 03" title="More worlds to explore." text="Mods, plugins, and datapacks that add texture to play — without getting in the way of the fun." href="/play/" link="See the inspiration" /&gt;&lt;InfoCard label="GAMES / 01" title="Small ideas, playable." text="Experiments where mechanics and atmosphere meet. Some ship, some teach me what to build next." href="/contact/" link="Share an idea" /&gt;&lt;/div&gt;&lt;div className="subpage-callout work-callout"&gt;&lt;span&gt;WHAT IS NEXT&lt;/span&gt;&lt;h2&gt;More projects will appear here as they become ready to share.&lt;/h2&gt;&lt;/div&gt;&lt;/&gt;}{p</span>age.className === <span class="branch-0 cbranch-no" title="branch not covered" >"about-page" &amp;&amp; &lt;div className="subpage-callout"&gt;&lt;span&gt;THE PRINCIPLE&lt;/span&gt;&lt;h2&gt;Make something that gives people a reason to stay curious.&lt;/h2&gt;&lt;/div&gt;}{p</span>age.className === <span class="branch-0 cbranch-no" title="branch not covered" >"process-page" &amp;&amp; &lt;div className="subpage-steps"&gt;{[["01", "Explore", "Find the interesting problem hiding underneath the obvious one."], ["02", "Make", "Build a rough, testable version and learn from using it."], ["03", "Refine", "Polish the details until the experience feels right."]].map(([number, title, text]) =&gt; &lt;article key={number}&gt;&lt;span&gt;{number}&lt;/span&gt;&lt;h2&gt;{title}&lt;/h2&gt;&lt;p&gt;{text}&lt;/p&gt;&lt;/article&gt;)}&lt;/div&gt;}{p</span>age.className === "contact-page" &amp;&amp; &lt;Link className="button button--primary" href="mailto:hello@inventoxtar.dev"&gt;hello@inventoxtar.dev &lt;span&gt;↗&lt;/span&gt;&lt;/Link&gt;}{page.className !== <span class="branch-0 cbranch-no" title="branch not covered" >"contact-page" &amp;&amp; &lt;Link className="button button--primary" href={page.className === "process-page" ? "/contact/" : page.className === "about-page" ? "/work/" : "/"}&gt;{page.className === "process-page" ? "Start a conversation" : page.className === "about-page" ? "See the work" : "Back to home"} &lt;span&gt;↗&lt;/span&gt;&lt;/Link&gt;}&lt;</span>/main&gt;&lt;/Shell&gt;;
+}
+&nbsp;
+<span class="cstat-no" title="statement not covered" ><span class="fstat-no" title="function not covered" >function InfoCard({ label, title, text, href, link }) { return &lt;article&gt;&lt;span&gt;{label}&lt;/span&gt;&lt;h2&gt;{title}&lt;/h2&gt;&lt;p&gt;{text}&lt;/p&gt;&lt;Link href={href}&gt;{link} ↗&lt;/Link&gt;&lt;/article&gt;; }</span></span>
+function PlayPage() { useReveals(["play-page"]); return &lt;Shell&gt;&lt;main className="subpage-main section-shell play-page"&gt;&lt;p className="eyebrow"&gt;04 / When I’m not building&lt;/p&gt;&lt;h1&gt;Player&lt;br /&gt;&lt;em&gt;one.&lt;/em&gt;&lt;/h1&gt;&lt;p className="subpage-lede"&gt;Games are part of the inspiration: worlds to explore, systems to study, and plenty of “one more run.” This is the current rotation, not a leaderboard.&lt;/p&gt;&lt;div className="play-stats"&gt;&lt;span&gt;&lt;b&gt;05&lt;/b&gt; current worlds&lt;/span&gt;&lt;span&gt;&lt;b&gt;∞&lt;/b&gt; new things to discover&lt;/span&gt;&lt;span&gt;&lt;b&gt;01&lt;/b&gt; curious developer&lt;/span&gt;&lt;/div&gt;&lt;div className="play-library"&gt;{games.map((game, index) =&gt; &lt;article className={`play-game play-game--${["forza", "minecraft", "genshin", "wuwa", "among"][index]} reveal`} key={game.name}&gt;&lt;div className="play-game__image" style={{ backgroundImage: `url('${game.image}')` }} /&gt;&lt;div className="play-game__shade" /&gt;&lt;div className="play-game__content"&gt;&lt;span&gt;{String(index + 1).padStart(2, "0")} / {game.type.toUpperCase()}&lt;/span&gt;&lt;h2&gt;{game.name}&lt;/h2&gt;&lt;p&gt;{["Open roads, bright skies, and the perfect line through a corner.", "Infinite building space and a constant source of ideas.", "Big worlds, small details, and characters that make exploration feel personal.", "Atmosphere, movement, and a soundtrack for late-night sessions.", "Simple rules, readable characters, and excellent suspicious energy."][index]}&lt;/p&gt;&lt;/div&gt;&lt;/article&gt;)}&lt;/div&gt;&lt;div className="play-note"&gt;&lt;span&gt;THE TAKEAWAY&lt;/span&gt;&lt;p&gt;The best games make a system feel like a place. That is the kind of feeling I want to bring into my own work.&lt;/p&gt;&lt;/div&gt;&lt;Link className="button button--primary" href="/"&gt;Back to home &lt;span&gt;↗&lt;/span&gt;&lt;/Link&gt;&lt;/main&gt;&lt;/Shell&gt;; }
+&nbsp;
+export default function App() {
+  const path = usePath();
+  const page = pageContent[path];
+  if (path === "/") return &lt;Home /&gt;;
+  if (path === "/play") return &lt;PlayPage /&gt;;
+  return <span class="branch-0 cbranch-no" title="branch not covered" >page ? &lt;Subpage page={page} /&gt; : &lt;</span>Subpage page={{ className: "contact-page", eyebrow: "404 / Not found", title: &lt;&gt;That page&lt;br /&gt;&lt;em&gt; wandered off.&lt;/em&gt;&lt;/&gt;, lede: "This route is not ready yet, but the rest of InventoXtar is still here." }} /&gt;;
+}
+&nbsp;</pre></td></tr></table></pre>
+
+                <div class='push'></div><!-- for sticky footer -->
+            </div><!-- /wrapper -->
+            <div class='footer quiet pad2 space-top1 center small'>
+                Code coverage generated by
+                <a href="https://istanbul.js.org/" target="_blank" rel="noopener noreferrer">istanbul</a>
+                at 2026-11-05T17:59:52.079Z
+            </div>
+        <script src="../../prettify.js"></script>
+        <script>
+            window.onload = function () {
+                prettyPrint();
+            };
+        </script>
+        <script src="../../sorter.js"></script>
+        <script src="../../block-navigation.js"></script>
+    </body>
+</html>
+    
